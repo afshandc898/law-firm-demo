@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { --color-navy: #1E293B; --color-gold: #D4AF37; --color-ivory: #FAFAF9; --color-burgundy: #7C2D12; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Crimson Text', serif; background: var(--color-ivory); color: var(--color-navy); }
+.demo-banner { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: linear-gradient(90deg, #1E293B 0%, #374151 100%); color: white; padding: 8px; text-align: center; font-size: 14px; font-family: 'Inter', sans-serif; }
+.demo-banner a { color: #D4AF37; text-decoration: underline; margin-left: 8px; }
+section { scroll-margin-top: 80px; }
